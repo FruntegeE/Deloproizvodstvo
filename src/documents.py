@@ -11,3 +11,9 @@ def register_document(number, title):
 
 def get_documents():
     return documents
+
+def search_document(number):
+    for document in documents:
+        if document["number"] == number:
+            return document
+    return None
