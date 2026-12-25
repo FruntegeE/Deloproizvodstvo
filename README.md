@@ -8,3 +8,10 @@ Information system for document management.
 - Document storage
 - Assignment of responsible employees
 - Execution status tracking
+
+## Development Status
+
+- Initial project structure created.
+- Document registration function implemented.
+- Document search function implemented.
+- Project documentation prepared.
